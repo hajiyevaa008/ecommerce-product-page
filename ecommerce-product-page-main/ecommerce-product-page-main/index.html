@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | E-commerce product page</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <img src="./images/icon-menu.svg" alt="">
+    </button>
+
+    <a href="#" class="logo"><img src="./images/logo.svg" alt="sneakers"></a>
+
+    <nav class="nav" aria-label="Main">
+      <button type="button" class="menu-close" aria-label="Close menu">
+        <img src="./images/icon-close.svg" alt="">
+      </button>
+      <ul>
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button type="button" class="cart-toggle" aria-label="Cart" aria-expanded="false">
+      <img src="./images/icon-cart.svg" alt="">
+      <span class="cart-badge" hidden>0</span>
+    </button>
+
+    <img class="avatar" src="./images/image-avatar.png" alt="Your profile">
+
+    <div class="cart" hidden>
+      <h2>Cart</h2>
+      <div class="cart-content">
+        <p>Your cart is empty.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="product">
+    <section class="gallery" aria-label="Product images">
+      <div class="gallery-main">
+        <button type="button" class="prev" aria-label="Previous image">
+          <img src="./images/icon-previous.svg" alt="">
+        </button>
+        <img class="main-image" src="./images/image-product-1.jpg" alt="Sneaker, photo 1">
+        <button type="button" class="next" aria-label="Next image">
+          <img src="./images/icon-next.svg" alt="">
+        </button>
+      </div>
+
+      <div class="thumbnails">
+        <button type="button" class="thumbnail active"><img src="./images/image-product-1-thumbnail.jpg" alt="Show photo 1"></button>
+        <button type="button" class="thumbnail"><img src="./images/image-product-2-thumbnail.jpg" alt="Show photo 2"></button>
+        <button type="button" class="thumbnail"><img src="./images/image-product-3-thumbnail.jpg" alt="Show photo 3"></button>
+        <button type="button" class="thumbnail"><img src="./images/image-product-4-thumbnail.jpg" alt="Show photo 4"></button>
+      </div>
+    </section>
+
+    <section class="details">
+      <p class="company">Sneaker Company</p>
+      <h1>Fall Limited Edition Sneakers</h1>
+      <p class="description">
+        These low-profile sneakers are your perfect casual wear companion. Featuring a
+        durable rubber outer sole, they’ll withstand everything the weather can offer.
+      </p>
+
+      <div class="price">
+        <span class="price-current">$125.00</span>
+        <span class="discount">50%</span>
+        <del class="price-old">$250.00</del>
+      </div>
+
+      <div class="actions">
+        <div class="quantity">
+          <button type="button" class="minus" aria-label="Decrease quantity">
+            <img src="./images/icon-minus.svg" alt="">
+          </button>
+          <span class="quantity-value" aria-live="polite">0</span>
+          <button type="button" class="plus" aria-label="Increase quantity">
+            <img src="./images/icon-plus.svg" alt="">
+          </button>
+        </div>
+
+        <button type="button" class="add-to-cart">
+          <img src="./images/icon-cart.svg" alt="">
+          Add to cart
+        </button>
+      </div>
+    </section>
+  </main>
+
+
+</body>
+</html>
